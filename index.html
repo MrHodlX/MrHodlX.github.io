@@ -225,7 +225,8 @@
         <div class="body">
           <p class="status"><span class="sev-high">2 HIGH</span> + 2 MEDIUM &middot; FIXED</p>
           <h3>Delegated rounds now check new VTXOs before forfeits go out.</h3>
-          <p>The wallet did not check that its new VTXOs were locked by its own unlock hash, and stored nothing before sending its forfeits. Also fixed: a Lightning send that could be refunded while it still paid, and repeated HTLC-receive VTXOs counted twice. Fixed within a week and credited in Second&rsquo;s release notes.</p>
+          <p>The wallet did not check that its new VTXOs were locked by its own unlock hash, and stored nothing before sending its forfeits. Also fixed: a Lightning send that could be refunded while it still paid, and repeated HTLC-receive VTXOs counted twice. Fixed within a week and credited by name in Second&rsquo;s changelog.</p>
+          <p class="evidence"><a href="https://github.com/ark-bitcoin/bark/commit/0730abbb77317007fc0744e268d5688e9e8c7805">Read the changelog credit (<span class="mono">0730abbb</span>)</a></p>
           <details>
             <summary>Fix commits (4)</summary>
             <ul class="mono">
@@ -243,7 +244,7 @@
           <p class="status"><span class="sev-high">CRITICAL</span> + MEDIUM &middot; FIXED</p>
           <h3>A failed write could make the app delete the seed on its next launch.</h3>
           <p>Reviewed at the team&rsquo;s request. A failed install-marker write could make the next launch treat the app as reinstalled. On the ecash card, the Schnorr nonce stayed in persistent storage after signing.</p>
-          <p class="evidence"><a href="https://github.com/getfoxy/iOS/security/advisories/GHSA-38xx-q9p3-2f57">Read the iOS advisory (<span class="mono">GHSA-38xx-q9p3-2f57</span>)</a> <a href="https://github.com/getfoxy/card/security/advisories/GHSA-vppf-jq63-hwx9">Read the card advisory (<span class="mono">GHSA-vppf-jq63-hwx9</span>)</a></p>
+          <p class="evidence"><a href="https://github.com/getfoxy/iOS/security/advisories/GHSA-38xx-q9p3-2f57">Read the iOS advisory (<span class="mono">GHSA-38xx-q9p3-2f57</span>)</a> <span>Card advisory (<span class="mono">GHSA-vppf-jq63-hwx9</span>) offline since the card repository was removed from GitHub.</span></p>
         </div>
       </li>
       <li id="ckpool">
