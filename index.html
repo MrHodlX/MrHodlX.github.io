@@ -219,7 +219,7 @@
     <span id="work"></span>
     <div class="section-head">
       <h2 id="findings-title">Public findings</h2>
-      <p>Every fixed, merged or credited entry links to something you can check yourself. Only findings that are fixed, public, or acknowledged with the project&rsquo;s permission are listed here. More than 30 other projects have private reports open; they get named once each one ships its fix.</p>
+      <p>Every fixed, merged or credited entry links to something you can check yourself. Only findings that are fixed, public, or acknowledged with the project&rsquo;s permission are listed here. 46 other projects have received private reports; each is named here once it ships its fix or the embargo ends.</p>
     </div>
 
     <dl class="legend" aria-label="What each status means">
@@ -230,6 +230,15 @@
     </dl>
 
     <ol class="record">
+      <li id="p2pool-v2">
+        <div class="who"><span class="project">P2Pool v2</span><span class="kind">Decentralized mining pool (testnet)</span><span class="date">Nov 2026</span></div>
+        <div class="body">
+          <p class="status">3 HIGH, 1 LOW &middot; FIXED</p>
+          <h3>Four advisories published with fixes; a fifth report is still private.</h3>
+          <p>A share with an oversized donation or fee aborted validating nodes and let a finder take up to 100% of a block, a far-future share was stored before the time rule ran, header responses could stall sync, and on testnet a longer extranonce2 could replace coinbase outputs. A fifth report stays private until fixed.</p>
+          <p class="evidence">Read the advisories (<a href="https://github.com/p2poolv2/p2poolv2/security/advisories/GHSA-3wcf-88wr-f7c4"><span class="mono">GHSA-3wcf-88wr-f7c4</span></a>, <a href="https://github.com/p2poolv2/p2poolv2/security/advisories/GHSA-rghp-xpr6-wf8g"><span class="mono">GHSA-rghp-xpr6-wf8g</span></a>, <a href="https://github.com/p2poolv2/p2poolv2/security/advisories/GHSA-78w3-x227-xp6x"><span class="mono">GHSA-78w3-x227-xp6x</span></a>, <a href="https://github.com/p2poolv2/p2poolv2/security/advisories/GHSA-4w3h-p5c6-vmcj"><span class="mono">GHSA-4w3h-p5c6-vmcj</span></a>)</p>
+        </div>
+      </li>
       <li id="bark">
         <div class="who"><span class="project">Second (Bark)</span><span class="kind">Ark wallet and server</span><span class="date">Nov 2026</span></div>
         <div class="body">
@@ -329,12 +338,30 @@
           <p class="evidence"><a href="https://github.com/sparrowwallet/sparrow/releases/tag/2.5.6">Read the Sparrow <span class="mono">2.5.6</span> release</a></p>
         </div>
       </li>
+      <li id="voidforge">
+        <div class="who"><span class="project">VoidForge</span><span class="kind">Dice-to-seed tool</span><span class="date">Oct 2026</span></div>
+        <div class="body">
+          <p class="status">2 MEDIUM &middot; FIXED</p>
+          <h3>A release attestation gap and a download that could save an old seed with new rolls, both fixed.</h3>
+          <p>The release workflow could attest a tampered build, and after an edit DOWNLOAD could save the old seed with the new rolls.</p>
+          <p class="evidence"><a href="https://gitlab.com/random21m/voidforge/-/blob/main/SECURITY.md">See the security acknowledgements (<span class="mono">SECURITY.md</span>)</a></p>
+        </div>
+      </li>
       <li id="bitbox">
         <div class="who"><span class="project">BitBoxApp</span><span class="kind">Hardware-wallet companion app</span><span class="date">Nov 2026</span></div>
         <div class="body">
           <p class="status">ACKNOWLEDGED &middot; PRIVATE HARDENING</p>
           <h3>Confirmed privately and tracked as hardening; no change has shipped yet.</h3>
           <p>A private report, sent PGP-encrypted to Shift Crypto&rsquo;s security team, who had already been tracking it internally. Listed with their permission; no details until they ship a change.</p>
+        </div>
+      </li>
+      <li id="electrum">
+        <div class="who"><span class="project">Electrum</span><span class="kind">Desktop Bitcoin and Lightning wallet</span><span class="date">Nov 2026</span></div>
+        <div class="body">
+          <p class="status">1 MEDIUM &middot; FEATURE REMOVED</p>
+          <h3>One revoked channel state could stop watchtower sync for every channel.</h3>
+          <p>A revoked state with an output worth less than the sweep fee stopped sync until a restart. Electrum removed the watchtower instead of fixing it.</p>
+          <p class="evidence"><a href="https://github.com/spesmilo/electrum/pull/11317">See the removal (<span class="mono">#11317</span>)</a></p>
         </div>
       </li>
       <li id="haller">
