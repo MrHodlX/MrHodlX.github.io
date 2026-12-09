@@ -238,7 +238,7 @@
     <span id="work"></span>
     <div class="section-head">
       <h2 id="findings-title">Public findings</h2>
-      <p>Every fixed, merged or credited entry links to something you can check yourself. Only findings that are fixed, public, or acknowledged with the project&rsquo;s permission are listed here. 46 other projects have received private reports; each is named here once it ships its fix or the embargo ends.</p>
+      <p>Every fixed, merged or credited entry links to something you can check yourself. Only findings that are fixed, public, or acknowledged with the project&rsquo;s permission are listed here. 45 other projects have received private reports; each is named here once it ships its fix or the embargo ends.</p>
     </div>
 
     <dl class="legend" aria-label="What each status means">
@@ -249,6 +249,15 @@
     </dl>
 
     <ol class="record">
+      <li id="ord">
+        <div class="who"><span class="project">ord</span><span class="kind">Indexer and explorer for sats, inscriptions and runes</span><span class="date">Dec 2026</span></div>
+        <div class="body">
+          <p class="status">1 MEDIUM &middot; FIXED</p>
+          <h3>One rune etching could make the indexer repeat the same lookup many times.</h3>
+          <p>When ord checked a rune etching for a commitment to the rune name, it fetched the commit transaction from Bitcoin Core once per matching data push. Casey Rodarmor fixed it to at most one fetch per input, shipped it in <span class="mono">0.29.2</span>, and credited the report. A second, low-severity note stays private.</p>
+          <p class="evidence"><a href="https://github.com/ordinals/ord/pull/4583">See the fix (<span class="mono">ord#4583</span>)</a> <a href="https://x.com/rodarmor/status/2130525886567137682">See the credit</a></p>
+        </div>
+      </li>
       <li id="p2pool-v2">
         <div class="who"><span class="project">P2Pool v2</span><span class="kind">Decentralized mining pool (testnet)</span><span class="date">Nov 2026</span></div>
         <div class="body">
